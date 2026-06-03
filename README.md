@@ -49,13 +49,13 @@ An industrial-grade indoor mobile robot prototype utilizing differential drive g
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Omraj09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Omraj's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omraj09&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Omraj's Top Languages" width="48%" />
+  <img src="https://github-readme-stats-alpha.vercel.app/api?username=Omraj09&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Omraj's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-alpha.vercel.app/api/top-langs?username=Omraj09&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Omraj's Top Languages" width="48%" />
 </p>
 
 ---
 
 ### 🤝 Get In Touch
 *   **LinkedIn:** [linkedin.com/in/omraj-sawant](https://www.linkedin.com/in/omraj-sawant)
-*   **Portfolio Website:** [omrajsawant.com](https://omrajsawant.com)
+*   **Portfolio Website:** [omraj.dpdns.org](https://omraj.dpdns.org)
 *   **Email:** [omraj.sawant@example.com](mailto:omraj.sawant@example.com)
