@@ -58,4 +58,4 @@ An industrial-grade indoor mobile robot prototype utilizing differential drive g
 ### 🤝 Get In Touch
 *   **LinkedIn:** [linkedin.com/in/omraj-sawant](https://www.linkedin.com/in/omraj-sawant)
 *   **Portfolio Website:** [omraj.dpdns.org](https://omraj.dpdns.org)
-*   **Email:** [omraj.sawant@example.com](mailto:omraj.sawant@example.com)
+*   **Email:** [sawantomraj098@gmail.com](mailto:sawantomraj098@gmail.com)
